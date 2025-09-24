@@ -1,0 +1,199 @@
+{
+  "ciudades": [
+    {
+      "nombre": "Montevideo",
+      "propiedades": [
+        {
+          "precio": 300000,
+          "tamano": 90,
+          "habitaciones": 3,
+          "link": "https://www.infocasas.com.uy/apartamento-en-venta-de-3-dormitorios-y-3-ba%C3%B1os-con-garage-en-pocitos/192831531"
+        },
+        {
+          "precio": 98000,
+          "tamano": 160,
+          "habitaciones": 3,
+          "link": "https://www.infocasas.com.uy/casablanca-ph-en-esquina-con-gran-potencial/192900937"
+        },
+        {
+          "precio": 125200,
+          "tamano": 47,
+          "habitaciones": 1,
+          "link": "https://www.infocasas.com.uy/exclusivo-apartamento-de-1-dormitorio-en-construccion-en-cordon-sur-%C2%A1inversion-inteligente-con-potencial-de-valorizacion/192857410"
+        },
+        {
+          "precio": 395000,
+          "tamano": 124,
+          "habitaciones": 3,
+          "link": "https://www.infocasas.com.uy/venta-apartamento-3-dormitorios-y-garaje-en-pocitos-nuevo/192803382"
+        },
+        {
+          "precio": 90000,
+          "tamano": 60,
+          "habitaciones": 2,
+          "link": "https://www.infocasas.com.uy/vendo-muy-lindo-apto-en-buceo-de-2dorm-y-patio/192793782"
+        },
+        {
+          "precio": 225000,
+          "tamano": 74,
+          "habitaciones": 1,
+          "link": "https://www.infocasas.com.uy/venta-apartamento-carrasco-7384-con-terraza-y-parrillero/192811490"
+        },
+        {
+          "precio": 80000,
+          "tamano": 36,
+          "habitaciones": 1,
+          "link": "https://www.infocasas.com.uy/venta-apartamento-1-dormitorio-con-terraza-de-uso-exclusivo/192642179"
+        },
+        {
+          "precio": 390000,
+          "tamano": 76,
+          "habitaciones": 2,
+          "link": "https://www.infocasas.com.uy/venta-espectacular-apartamento-de-2-dormitorios-id-6477/192647406"
+        },
+        {
+          "precio": 352980,
+          "tamano": 65,
+          "habitaciones": 1,
+          "link": "https://www.infocasas.com.uy/venta-apartamento-1-dormitorio-con-garaje-puerto-del-buceo-a-estrenar/192693502"
+        },
+        {
+          "precio": 127423,
+          "tamano": 50,
+          "habitaciones": 1,
+          "link": "https://www.infocasas.com.uy/venta-apartamento-1-dormitorio-en-la-blanqueada-montevideo/192644531"
+        }
+      ]
+    },
+    {
+      "nombre": "Canelones",
+      "propiedades": [
+        {
+          "precio": 250000,
+          "tamano": 234,
+          "habitaciones": 5,
+          "link": "https://www.infocasas.com.uy/casa-en-venta-las-piedras-ideal-para-inversores-centrica/192702111"
+        },
+        {
+          "precio": 358800,
+          "tamano": 116,
+          "habitaciones": 3,
+          "link": "https://www.infocasas.com.uy/venta-de-apartamente-de-3-dormitorios-en-costanera-village-barra-de-carrasco/192693522"
+        },
+        {
+          "precio": 285000,
+          "tamano": 155,
+          "habitaciones": 3,
+          "link": "https://www.infocasas.com.uy/estupendo-chalet-clasico-casi-el-mar/191557046"
+        },
+        {
+          "precio": 300000,
+          "tamano": 100,
+          "habitaciones": 3,
+          "link": "https://www.infocasas.com.uy/medanos-de-solymar-a-estrenar-3-dorm-3-ba%C3%B1os-parrillero-cochera/192482696"
+        },
+        {
+          "precio": 570000,
+          "tamano": 242,
+          "habitaciones": 4,
+          "link": "https://www.infocasas.com.uy/venta-en-altos-de-la-tahona/192877590"
+        },
+        {
+          "precio": 470000,
+          "tamano": 270,
+          "habitaciones": 3,
+          "link": "https://www.infocasas.com.uy/venta-casa-3-dormitorios-en-mirador-de-la-tahona-piscina-apta-banco-ubicacion-destacada/192816824"
+        },
+        {
+          "precio": 380000,
+          "tamano": 122,
+          "habitaciones": 3,
+          "link": "https://www.infocasas.com.uy/casa-venta-3-dormitorios-con-parrillero-jardin-y-garage-barra-de-carrasco/192635237"
+        },
+        {
+          "precio": 940000,
+          "tamano": 378,
+          "habitaciones": 4,
+          "link": "https://www.infocasas.com.uy/venta-casa-de-dise%C3%B1o-de-4-dormitorios-en-barrio-privado-carmel/190972819"
+        },
+        {
+          "precio": 295000,
+          "tamano": 150,
+          "habitaciones": 3,
+          "link": "https://www.infocasas.com.uy/venta-lomas-de-solymar-casa-3-dorm-3-ba%C3%B1os-parrillero/191655049"
+        },
+        {
+          "precio": 269000,
+          "tamano": 91,
+          "habitaciones": 3,
+          "link": "https://www.infocasas.com.uy/venta-casa-3-dormitorios-en-el-corazon-de-solymar-sur-canelones/192789127"
+        }
+      ]
+    },
+    {
+      "nombre": "Paysandú",
+      "propiedades": [
+        {
+          "precio": 160000,
+          "tamano": 165,
+          "habitaciones": 3,
+          "link": "https://www.infocasas.com.uy/venta-apto-a-reciclar-en-paysandu/190644475"
+        },
+        {
+          "precio": 95000,
+          "tamano": 56,
+          "habitaciones": 1,
+          "link": "https://www.infocasas.com.uy/due%C3%B1o-vende-apartamento-con-cochera-de-1-dormitorio-en-paysandu-oportunidad/190940789"
+        },
+        {
+          "precio": 270000,
+          "tamano": 206,
+          "habitaciones": 4,
+          "link": "https://www.infocasas.com.uy/gran-oportunidad-casa-de-dos-plantas-sobre-avda-espa%C3%B1a-vende-due%C3%B1o-directo/190602625"
+        },
+        {
+          "precio": 450000,
+          "tamano": 355,
+          "habitaciones": 4,
+          "link": "https://www.infocasas.com.uy/propiedad-a-estrenar-muy-moderna/192215335"
+        },
+        {
+          "precio": 117000,
+          "tamano": 120,
+          "habitaciones": 3,
+          "link": "https://www.infocasas.com.uy/casa-centrica-en-excelente-estado-zorrilla-esquina-ayacucho-/187743881"
+        },
+        {
+          "precio": 370000,
+          "tamano": 300,
+          "habitaciones": 4,
+          "link": "https://www.infocasas.com.uy/venta-casa-centrica-en-paysandu/192341749"
+        },
+        {
+          "precio": 140000,
+          "tamano": 138,
+          "habitaciones": 2,
+          "link": "https://www.infocasas.com.uy/casa-en-venta-zona-centro-paysandu/192621469"
+        },
+        {
+          "precio": 312000,
+          "tamano": 456,
+          "habitaciones": 2,
+          "link": "https://www.infocasas.com.uy/casa-en-venta-2-dormitorios-con-opcion-a-3-financiacion/192392904"
+        },
+        {
+          "precio": 440000,
+          "tamano": 375,
+          "habitaciones": 3,
+          "link": "https://www.infocasas.com.uy/hermosa-propiedad-en-venta/192858322"
+        },
+        {
+          "precio": 44900,
+          "tamano": 44,
+          "habitaciones": 2,
+          "link": "https://www.infocasas.com.uy/casa-construccion-modular/192801150"
+        }
+      ]
+    }
+  ]
+}
